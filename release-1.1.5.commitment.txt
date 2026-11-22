@@ -1,0 +1,15 @@
+ADRIAN MILESTONE COMMITMENT v1
+milestone:     release-1.1.5
+builtUTC:      2026-11-22T17:33:38Z
+
+manifest-sha256:  deaf7f51c8ebe8a50e999b10f0b8695d5a15c2e95297140acb5a6408ee724fda
+signature-sha256: f4ba8236daaca1e991dcb4f79edb12e8f2937ac269e7ca697994fdd50e2d1158
+signing-key-fpr:  SHA256:pk5S5cpmAd4GmpsqadWx6dr+M8v20QpOG2ZD+T+78Wo
+signing-key:      ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIH300QJrytE/QWyoAmV2SAK5gGG85g8rtf7gYmLqHFc4 luggruff adrian milestone signing
+
+[mgs4] commit d5eb36e83755200835fbac3219d7e766506efa3c  tag c38b9611f8f424d6e50388034b1429dc260fc408
+[bbtracker] commit 36eb5b8616c72c6f0c2ab93311cd92ccfe03e8b7  tag 2be665f71e6c12dadb5f60a31bcb89dffba75938
+
+The manifest lists the SHA-256 of every tracked file at those commits.
+It and the source stay private. Timestamping this file externally
+attests that the state and the signature over it both existed by then.
